@@ -15,13 +15,28 @@ To run the TinyLinker project using Docker, follow these steps:
     ```bash
     cd TinyLinker
     ```
+3. **Polulate The Environment file `.env`**
 
-3. **Start the Application with Docker Compose**:
+    ```env
+    NEXTAUTH_SECRET=secretjeynext
+    NEXTAUTH_URL=http://localhost:3000 # Your choice
+    NEXT_PUBLIC_DOMAIN=http://localhost:3000 # Your choice
+    JWT_SECRET=secrety
+    AUTH_TL_BASE_URL=http://authtl:8080
+    SHORTIFY_BASE_URL=http://tlshorten:8080
+    REDIS_URL=redis://redis:6379
+
+
+    GOOGLE_CLIENT_ID=clientIDvalue
+    GOOGLE_CLIENT_SECRET=clientsecretvalue
+    ```
+
+4. **Start the Application with Docker Compose**:
     ```bash
     sudo docker compose up -d
     ```
 
-4. **Check the Logs**:
+5. **Check the Logs**:
     Ensure everything is running as expected by viewing the logs:
     ```bash
     sudo docker compose logs -f
